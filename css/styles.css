@@ -1,0 +1,321 @@
+body * {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    max-width: 1440px;
+}
+
+body,
+h3,
+h4,
+p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    padding: 0;
+    background-color: transparent;
+}
+
+.flx {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flx-column {
+    display: flex;
+    flex-direction: column;
+    row-gap: 9px;
+}
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --light-grayish-violet: hsl(270, 3%, 87%);
+    --Dark-grayish-violet: hsl(279, 6%, 55%);
+    --Very-dark-violet: hsl(278, 68%, 11%);
+    --light-grey: hsl(270, 3%, 87%);
+    --Linear-gradient: hsl(249, 99%, 64%) to hsl(278, 94%, 30%);
+}
+
+.space-grotesk {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 23px;
+}
+
+article {
+    display: flex;
+    align-items: center;
+    gap: 127px;
+    background: var(--white);
+    flex-wrap: wrap;
+
+    .left {
+        width: 50%;
+
+        .main-image {
+            min-height: 900px;
+            background-image: url(../images/bg-main-desktop.png);
+            background-repeat: no-repeat;
+            max-width: 483px;
+            position: relative;
+
+            .front {
+                background-image: url(../images/bg-card-front.png);
+                background-repeat: no-repeat;
+                max-width: 447px;
+                width: 100%;
+                min-height: 245px;
+                position: absolute;
+                top: 21%;
+                right: 0;
+                transform: translateX(29%);
+
+                .card-info {
+                    padding: 28px 27px 26px 32px;
+
+                    img {
+
+                        margin-bottom: 64px;
+                    }
+
+                    .numero {
+                        font-size: 28px;
+                        line-height: 36px;
+                        letter-spacing: 3.42222px;
+                        color: var(--white);
+                        margin-bottom: 25px;
+                    }
+
+                    .name {
+                        font-size: 14px;
+                        line-height: 18px;
+                        letter-spacing: 2px;
+                        text-transform: uppercase;
+                        color: var(--white);
+                    }
+
+                    .month {
+                        font-size: 14px;
+                        line-height: 18px;
+                        text-align: right;
+                        letter-spacing: 2px;
+                        text-transform: uppercase;
+                        color: var(--white);
+
+
+                    }
+                }
+
+            }
+
+            .back {
+                background-image: url(../images/bg-card-back.png);
+                width: 447px;
+                height: 245px;
+                position: relative;
+                position: absolute;
+                top: 52%;
+                right: -50%;
+
+
+
+                p {
+                    font-size: 14px;
+                    line-height: 18px;
+                    text-align: right;
+                    letter-spacing: 2px;
+                    text-transform: uppercase;
+                    color: var(--white);
+                    position: absolute;
+                    top: 50%;
+                    right: 0;
+                    transform: translateX(-167%) translateY(-50%)
+                }
+            }
+
+        }
+    }
+
+    .right {
+        /* max-width: 50%; */
+        max-width: 381px;
+        width: 100%;
+        /* min-height: 352px; */
+        align-content: center;
+
+        label {
+            font-size: 12px;
+            line-height: 15px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--Very-dark-violet);
+
+        }
+
+        input[type="text"]::placeholder {
+            color: var(--Very-dark-violet);
+            font-family: "Space Grotesk", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 18px;
+            line-height: 23px;
+            opacity: 0.25;
+            mix-blend-mode: normal;
+            opacity: 0.25;
+            font-family: inherit;
+            padding-block: 11px;
+            padding-left: 16px;
+        }
+
+
+        input[type="text"] {
+            box-sizing: border-box;
+            background: var(--white);
+            border: 1px solid var(--light-grey);
+            border-radius: 8px;
+            height: 45px;
+            max-width: 381px;     
+        }
+
+        input:focus {
+            outline: none;
+            border: 1px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(white, white),
+                linear-gradient(to bottom, hsl(249, 99%, 64%), hsl(278, 94%, 30%));
+            padding-left: 16px;
+            padding-block: 11px;
+            font-family: 'Space Grotesk';
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 23px;
+            color: var(--Very-dark-violet);
+
+
+        }
+
+        input[type="number"] {
+            box-sizing: border-box;
+            background: var(--white);
+            border: 1px solid var(--light-grey);
+            border-radius: 8px;
+            height: 45px;
+            max-width: 381px;
+            padding-block: 11px;
+        }
+
+        input[type="number"]:focus {
+            outline: none;
+            border: 1px solid transparent;
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            background-image: linear-gradient(white, white),
+                linear-gradient(to bottom, hsl(249, 99%, 64%), hsl(278, 94%, 30%));
+
+        }
+
+        input[type="number"]::placeholder {
+            font-size: 18px;
+            line-height: 23px;
+            color: var(--Very-dark-violet);
+            mix-blend-mode: normal;
+            opacity: 0.25;
+            padding-block: 11px;
+            padding-left: 16px;
+        }
+
+        input[type="number"]::-webkit-inner-spin-button {
+            appearance: none;
+        }
+
+        .card-name {
+            margin-bottom: 26px;
+        }
+
+        .card-number {
+            margin-bottom: 26px;
+        }
+
+        .number-section {
+            margin-bottom: 40px;
+
+            .expiry-date {
+                input[type="text"] {
+                    width: 80px;
+                    height: 45px;
+                }
+
+                .calendar {
+                    gap: 10px;
+                }
+            }
+
+            .validation-code {
+                input[type="number"]{
+                  width: 191px;  
+                }
+                }
+
+
+            }
+        }
+
+        button {
+            max-width: 381px;
+            width: 100%;
+            background: var(--Very-dark-violet);
+            border-radius: 8px;
+            line-height: 23px;
+            color: var(--white);
+            padding: 15px 157px;
+
+
+
+        }
+
+        .complete {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            img {
+                width: 80px;
+                height: 80px;
+                margin-bottom: 35px;
+            }
+
+            span {
+                font-weight: 500;
+                font-size: 28px;
+                line-height: 36px;
+                text-align: center;
+                letter-spacing: 3.42px;
+                color: var(--Very-dark-violet);
+                margin-bottom: 16px;
+            }
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 23px;
+            color: var(--Dark-grayish-violet);
+            margin-bottom: 48px;
+        }
+    }
